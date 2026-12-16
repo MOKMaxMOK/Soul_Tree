@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Soul & Memory Tree · An Eternal Cycle</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23081214'/%3E%3Cpath d='M32 8 54 32 32 56 10 32Z' fill='none' stroke='%23e8c994' stroke-width='2'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%2386e5d5'/%3E%3C/svg%3E">
+
+
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body>
+<div id="world"></div><div id="vignette"></div><div class="grain"></div>
+<div id="loader"><div class="load-inner"><div class="load-ring"></div><p>Soul &amp; Memory Tree</p><small>AWAKENING THE MEMORY WITHIN</small></div></div>
+<div class="ui">
+<header><div class="brand"><div class="sigil"><span></span></div><div><h1>Soul &amp; Memory Tree</h1><div class="eyebrow">An Eternal Cycle</div></div></div><div class="top-actions"><button class="icon-btn active" id="cinematic" title="Cinematic Orbit"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><ellipse cx="12" cy="12" rx="10" ry="5" transform="rotate(-30 12 12)"/></svg></button><button class="icon-btn" id="soundless" title="Reset view"><svg viewBox="0 0 24 24"><path d="M4 9a8 8 0 1 1-.5 5M4 4v5h5"/></svg></button><button class="icon-btn" id="zen" title="Hide UI · Zen Mode"><svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></div></header>
+<section class="life glass"><div class="section-head"><h2>LIFECYCLE</h2><span id="stageCount">03 / 06</span></div><div class="stages" id="stages"></div><div class="life-info"><div class="age" id="age">Year 384 · Soulfire Bloom</div><p id="stageDesc">Aurora leaves unfurl above a labyrinth of roots. Every hanging flame holds a memory not yet forgotten.</p></div><div class="growth-row"><span>Growth Speed</span><select id="growth"><option value="0">Locked</option><option value="1">1×</option><option value="10">10×</option><option value="60">60×</option><option value="360">360×</option></select><label class="lock"><input type="checkbox" id="lock">Lock</label></div></section>
+<section class="weather glass"><div class="section-head"><h2>WEATHER</h2><span id="weatherEn">CLEAR</span></div><div class="weather-grid" id="weatherGrid"></div><div class="auto-row"><span>AUTO WEATHER</span><button class="switch" id="autoWeather" aria-label="Auto weather"></button></div></section>
+<div class="dock glass"><div class="clock-row"><button class="play" id="play" title="Pause time"><svg id="playIcon" viewBox="0 0 12 12"><path d="M2 1h3v10H2zm5 0h3v10H7z"/></svg></button><div class="clock"><span id="clock">18:24</span><small id="period">Dusk</small></div><div class="presets"><button class="preset" data-time="6.1">Sunrise</button><button class="preset" data-time="12">Noon</button><button class="preset active" data-time="18.4">Sunset</button><button class="preset" data-time="0">Midnight</button></div><select class="speed" id="timeSpeed" title="Time speed"><option value="0">Paused</option><option value="1">1×</option><option value="60">60×</option><option value="360">360×</option><option value="1440">1440× · 1 Day / Min</option><option value="7200">7200×</option></select></div><div class="scrub"><input id="timeScrub" type="range" min="0" max="24" step="0.01" value="18.4" aria-label="Time of day"></div><div class="ticks"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div><div class="dock-foot"><span>ONE DAY, ONE CYCLE · TIME FLOWS ON</span><span class="live"><i></i><span id="status">LIVING WORLD</span></span></div></div>
+<div class="hint"><span><svg viewBox="0 0 16 16"><rect x="4" y="1" width="8" height="13" rx="4"/><path d="M8 1v5"/></svg>Drag to orbit</span><span><svg viewBox="0 0 16 16"><path d="M8 1v14M1 8h14"/></svg>Scroll to zoom</span><span>Press H to hide UI</span></div>
+<div class="quote">Every soul leaves a light.<small>EVERY LIGHT REMEMBERS</small></div>
+</div>
+<div class="toast glass" id="toast"></div>
